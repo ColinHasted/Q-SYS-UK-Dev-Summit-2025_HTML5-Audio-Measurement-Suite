@@ -1,7 +1,6 @@
-/* Load the full SinkinSans family (weights / italics). Files are in public/assets/fonts */
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-100Thin-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-100Thin-webfont.woff') format('woff');
   font-weight: 100;
   font-style: normal;
   font-display: block;
@@ -9,7 +8,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-200XLight-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-200XLight-webfont.woff') format('woff');
   font-weight: 200;
   font-style: normal;
   font-display: block;
@@ -17,7 +16,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-300Light-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-300Light-webfont.woff') format('woff');
   font-weight: 300;
   font-style: normal;
   font-display: block;
@@ -25,7 +24,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-400Regular-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-400Regular-webfont.woff') format('woff');
   font-weight: 400;
   font-style: normal;
   font-display: block;
@@ -33,7 +32,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-500Medium-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-500Medium-webfont.woff') format('woff');
   font-weight: 500;
   font-style: normal;
   font-display: block;
@@ -41,7 +40,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-600SemiBold-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-600SemiBold-webfont.woff') format('woff');
   font-weight: 600;
   font-style: normal;
   font-display: block;
@@ -49,7 +48,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-700Bold-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-700Bold-webfont.woff') format('woff');
   font-weight: 700;
   font-style: normal;
   font-display: block;
@@ -57,7 +56,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-800Black-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-800Black-webfont.woff') format('woff');
   font-weight: 800;
   font-style: normal;
   font-display: block;
@@ -65,7 +64,7 @@
 
 @font-face {
   font-family: 'SinkinSans';
-  src: url('/assets/fonts/SinkinSans-900XBlack-webfont.woff') format('woff');
+  src: url('../public/fonts/SinkinSans-900XBlack-webfont.woff') format('woff');
   font-weight: 900;
   font-style: normal;
   font-display: block;

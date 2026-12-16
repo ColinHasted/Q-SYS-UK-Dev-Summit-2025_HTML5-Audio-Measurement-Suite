@@ -1,4 +1,4 @@
-import { Component, input, output } from '@angular/core';
+import { Component, input, output, ChangeDetectionStrategy } from '@angular/core';
 
 
 @Component({
@@ -13,6 +13,7 @@ import { Component, input, output } from '@angular/core';
       </label>
     </div>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: [`
     .toggle {
       align-items: center;

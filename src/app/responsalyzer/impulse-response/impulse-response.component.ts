@@ -1,4 +1,4 @@
-import { Component, effect, input, Signal, signal } from '@angular/core';
+import { Component, effect, input, Signal, signal, ChangeDetectionStrategy } from '@angular/core';
 import { Chart, registerables } from 'chart.js';
 import {
   QrwcResponsalyzerComponent,
@@ -8,6 +8,7 @@ import {
 @Component({
   selector: 'app-impulse-response',
   imports: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './impulse-response.component.html',
 })
 export class ImpulseResponseComponent {

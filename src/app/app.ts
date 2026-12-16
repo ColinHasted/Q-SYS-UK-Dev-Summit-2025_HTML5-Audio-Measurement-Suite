@@ -1,5 +1,6 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { QrwcAngularService } from './services/qrwc-angular-service';
+import { environment } from '../environments/environment';
 import { QrwcResponsalyzerComponent } from './services/components/qrwc-responsalyzer-component';
 import { RtaBandwidth } from './services/components/qrwc-responsalyzer-component';
 import { ImpulseResponseComponent } from './responsalyzer/impulse-response/impulse-response.component';
@@ -28,13 +29,10 @@ import { GainComponent } from './responsalyzer/gain/gain.component';
     ViewToggleComponent,
   ],
   templateUrl: './app.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.scss',
 })
 export class App {
-    // Change this to your Core's IP address if different
-  // Or use the `host` query parameter in the URL to override it
-  readonly coreIpAddress = '192.168.1.220';
-
   readonly qrwcService = inject(QrwcAngularService);
   public readonly responsalyzerComponent = new QrwcResponsalyzerComponent(
     'Responsalyzer',
@@ -47,14 +45,22 @@ export class App {
     try {
       const entries = this.getQueryParameters();
       const pollVal = entries['poll'];
-      const coreIP = String(entries['host'] ?? this.coreIpAddress);
+      // The Core address and access key are set in src/environments/environment.ts
+      // Use the `host` query parameter in the URL to override the address
+      const { host: defaultHost, apiKey } = environment.qsys;
+      const host = String(entries['host'] ?? defaultHost);
 
       const pollingInterval =
         typeof pollVal === 'number'
           ? pollVal
           : parseInt(String(pollVal ?? ''), 10) || 200;
 
-      await this.qrwcService.connect(coreIP, pollingInterval);
+      await this.qrwcService.connect({
+        host,
+        // Never send the key to another host, or a crafted ?host= link could steal it
+        apiKey: host === defaultHost ? apiKey : undefined,
+        pollingInterval,
+      });
       console.log('QRWC connected at app startup');
     } catch (err) {
       console.error('Failed to connect QRWC on startup:', err);

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { QrwcPinkNoiseComponent } from '../../services/components/qrwc-pink-noise-component';
 import { EditableValueComponent } from '../../shared/editable-value/editable-value.component';
 import { PinkToggleComponent } from './pink-toggle/pink-toggle.component';
@@ -7,6 +7,7 @@ import { PinkToggleComponent } from './pink-toggle/pink-toggle.component';
   selector: 'app-pink-noise',
   imports: [EditableValueComponent, PinkToggleComponent],
   templateUrl: './pink-noise.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './pink-noise.component.scss'
 })
 export class PinkNoiseComponent {

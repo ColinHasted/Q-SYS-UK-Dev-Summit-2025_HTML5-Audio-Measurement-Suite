@@ -1,4 +1,4 @@
-import { Component, computed } from '@angular/core';
+import { Component, computed, ChangeDetectionStrategy } from '@angular/core';
 import { DecimalPipe } from '@angular/common';
 import { QrwcSplMeterComponent } from '../../services/components/qrwc-spl-meter-component';
 import { EditableValueComponent } from '../../shared/editable-value/editable-value.component';
@@ -7,6 +7,7 @@ import { EditableValueComponent } from '../../shared/editable-value/editable-val
   selector: 'app-spl',
   imports: [DecimalPipe, EditableValueComponent],
   templateUrl: './spl.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './spl.component.scss',
 })
 export class SplComponent {
