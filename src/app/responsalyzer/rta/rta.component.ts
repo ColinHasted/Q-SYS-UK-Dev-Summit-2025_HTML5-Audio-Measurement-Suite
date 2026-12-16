@@ -1,10 +1,11 @@
-import { Component, effect, input } from '@angular/core';
+import { Component, effect, input, ChangeDetectionStrategy } from '@angular/core';
 import { Chart, registerables, LogarithmicScale } from 'chart.js';
 
 @Component({
   selector: 'app-rta',
   imports: [],
   templateUrl: './rta.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './rta.component.scss',
 })
 export class RtaComponent {

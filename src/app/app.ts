@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { QrwcAngularService } from './services/qrwc-angular-service';
 import { QrwcResponsalyzerComponent } from './services/components/qrwc-responsalyzer-component';
 import { RtaBandwidth } from './services/components/qrwc-responsalyzer-component';
@@ -28,6 +28,7 @@ import { GainComponent } from './responsalyzer/gain/gain.component';
     ViewToggleComponent,
   ],
   templateUrl: './app.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.scss',
 })
 export class App {

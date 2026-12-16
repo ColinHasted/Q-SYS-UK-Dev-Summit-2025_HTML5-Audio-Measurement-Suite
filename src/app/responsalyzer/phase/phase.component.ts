@@ -1,4 +1,4 @@
-import { Component, effect, input } from '@angular/core';
+import { Component, effect, input, ChangeDetectionStrategy } from '@angular/core';
 import { Chart, LogarithmicScale, registerables } from 'chart.js';
 import {
   QrwcResponsalyzerComponent,
@@ -8,6 +8,7 @@ import {
 @Component({
   selector: 'app-phase',
   imports: [],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './phase.component.html',
 })
 export class PhaseComponent {
